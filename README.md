@@ -4,7 +4,7 @@ Welcome to my official personal portfolio repository.
 
 I am **Muzamil Ahmad Mir**, a Software Developer from Bandipora, Jammu & Kashmir, India. I am passionate about modern web technologies, software development, creative UI/UX, and emerging technologies.
 
-🌐 **Live Portfolio:** https://muzamilmeercom.vercel.app/
+🌐 **Live Portfolio:** https://wikipedia-muzamil.vercel.app/
 
 ---
 
@@ -68,7 +68,7 @@ Implemented features:
 
 ## 🌐 Connect With Me
 
-- **Portfolio:** https://muzamilmeercom.vercel.app/
+- **Portfolio:** https://wikipedia-muzamil.vercel.app/
 - **GitHub:** https://github.com/muzamilmeerdev
 - **LinkedIn:** https://www.linkedin.com/in/muzamilmeerdev
 
